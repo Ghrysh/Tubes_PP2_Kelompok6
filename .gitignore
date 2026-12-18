@@ -1,0 +1,6 @@
+target/
+config/db.properties
+*.class
+*.log
+.nb-gradle/
+nbproject/private/
