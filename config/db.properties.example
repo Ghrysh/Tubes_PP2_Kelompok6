@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://localhost:3306/db_arena7_futsal?useSSL=false&serverTimezone=Asia/Jakarta
+db.user=root
+db.password=
